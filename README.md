@@ -40,3 +40,11 @@ Los números de ventana siguen siendo los de las tarjetas; no representan el dí
 Los días 7 y 8 quedan libres. Las clases anfitrionas reúnen los hallazgos ya entregados por las demás: no necesitan coincidir físicamente. Este reparto sustituye la propuesta opcional de equipos para las ventanas finales de la guía inicial.
 
 El selector de fechas filtra las ventanas y las ordena según la jornada. Las fechas son una planificación docente y no bloquean los ensayos según el reloj. Se conservan los códigos y las partidas anteriores.
+
+
+
+## Ambientación navideña cálida
+
+El calendario incluye un taller navideño ilustrado, luces doradas, madera, ramas de abeto y lazos. La decoración se encuentra en `warm-christmas.css` y en los recursos `assets/cozy-christmas-workshop.webp` y `assets/velvet-bow.svg`. Se mantienen las ventanas, sus códigos, el plan de aperturas y la clave de guardado de las partidas.
+
+La ilustración del taller fue generada con la herramienta integrada de imágenes. Brief: taller científico navideño de cuento, luz cálida, árbol con adornos de átomos, ADN, matraces y geometría; pared clara a la izquierda para mantener legible el título; sin texto.
