@@ -19,3 +19,24 @@ La partida se guarda en cada navegador. No se sincroniza automáticamente entre 
 ## Material docente
 
 Este paquete contiene solo el juego. Los imprimibles y el solucionario se conservan aparte; no es necesario subirlos al repositorio.
+
+
+## Plan de aperturas · diciembre de 2026
+
+Los números de ventana siguen siendo los de las tarjetas; no representan el día del mes. Cada fecha coincide con un día de clase del horario facilitado. Dentro de cada jornada se sigue el orden de las asignaturas, sin inventar horas.
+
+| Fecha | Ventanas en orden de clase |
+| --- | --- |
+| Martes 1 | 4 Química Y12 · 8 Física Y13 · 5 Biología Y12 |
+| Miércoles 2 | 2 CCSS Y12 · 6 Mates II Y13 · 3 Física Y12 · 7 CCSS Y13 |
+| Jueves 3 | 1 Mates II Y12 · 10 Biología Y13 · 9 Química Y13 |
+| Miércoles 9 | 12 CCSS Y12 · 14 Química Y12 · 16 Mates II Y13 · 13 Física Y12 · 17 CCSS Y13 · 15 Biología Y12 |
+| Jueves 10 | 11 Mates II Y12 · 18 Física Y13 · 20 Biología Y13 · 19 Química Y13 |
+| Martes 15 | 21 Final compartido, anfitriona Biología Y12 |
+| Miércoles 16 | 22 Final compartido, anfitriona CCSS Y12 |
+| Jueves 17 | 23 Final compartido, anfitriona Física Y13 |
+| Viernes 18 | 24 Final compartido, anfitriona Biología Y13 |
+
+Los días 7 y 8 quedan libres. Las clases anfitrionas reúnen los hallazgos ya entregados por las demás: no necesitan coincidir físicamente. Este reparto sustituye la propuesta opcional de equipos para las ventanas finales de la guía inicial.
+
+El selector de fechas filtra las ventanas y las ordena según la jornada. Las fechas son una planificación docente y no bloquean los ensayos según el reloj. Se conservan los códigos y las partidas anteriores.
